@@ -29,11 +29,11 @@
                 <div class="space-y-3 text-gray-400">
                     <div class="flex items-start">
                         <i data-lucide="map-pin" class="h-5 w-5 mr-2 mt-1 text-primary"></i>
-                        <span>Registered Office: Assam, within the jurisdiction of the Registrar of Companies, Guwahati.</span>
+                        <span>Registered Office: Murara, P.O. Rangia, Kamrup, Assam</span>
                     </div>
                     <div class="flex items-center">
                         <i data-lucide="mail" class="h-5 w-5 mr-2 text-primary"></i>
-                        <span>info.jypko@gmail.com</span>
+                        <span>bodolandfoundation@gmail.com</span>
                     </div>
                     <div class="flex items-center">
                         <i data-lucide="phone" class="h-5 w-5 mr-2 text-primary"></i>

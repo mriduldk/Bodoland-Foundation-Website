@@ -14,7 +14,7 @@
                         Our Mission
                         <i data-lucide="arrow-right" class="ml-2 h-5 w-5"></i>
                     </a>
-                    <a href="mailto:info.jypko@gmail.com" class="inline-flex items-center justify-center px-8 py-3 border border-gray-300 text-base font-medium rounded-md text-gray-700 bg-white hover:bg-gray-50 transition-colors shadow-sm hover:shadow-md">
+                    <a href="mailto:bodolandfoundation@gmail.com" class="inline-flex items-center justify-center px-8 py-3 border border-gray-300 text-base font-medium rounded-md text-gray-700 bg-white hover:bg-gray-50 transition-colors shadow-sm hover:shadow-md">
                         Contact Us
                     </a>
                 </div>

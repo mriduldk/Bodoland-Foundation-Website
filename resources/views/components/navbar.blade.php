@@ -12,7 +12,7 @@
                 <a href="#home" class="text-gray-600 hover:text-primary transition-colors">Home</a>
                 <a href="#mission" class="text-gray-600 hover:text-primary transition-colors">Mission</a>
                 <a href="#pillars" class="text-gray-600 hover:text-primary transition-colors">Key Pillars</a>
-                <a href="mailto:info.jypko@gmail.com" class="bg-primary text-white px-4 py-2 rounded-md hover:bg-green-700 transition-colors flex items-center gap-2">
+                <a href="mailto:bodolandfoundation@gmail.com" class="bg-primary text-white px-4 py-2 rounded-md hover:bg-green-700 transition-colors flex items-center gap-2">
                     <span>Get Involved</span>
                 </a>
             </div>
@@ -40,7 +40,7 @@
             <a href="#home" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50">Home</a>
             <a href="#mission" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50">Mission</a>
             <a href="#pillars" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50">Key Pillars</a>
-            <a href="/contact" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50">Contact</a>
+            {{-- <a href="/contact" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50">Contact</a> --}}
         </div>
     </div>
 </nav>
